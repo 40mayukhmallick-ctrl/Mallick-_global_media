@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mallick Global Media | Websites for new businesses</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="logo" href="#top">Mallick Global Media</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#brief">Start</a>
+      <button id="theme" type="button">Light mode</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <h1>Your business deserves its own website.</h1>
+        <p>We build clean, mobile-friendly websites for shops, retailers and new businesses.</p>
+        <a class="btn" href="#brief">Describe your website</a>
+      </div>
+      <div class="browser" aria-label="Live preview of your website">
+        <div class="bar"><i></i><i></i><i></i><span id="pvUrl">yourbusiness.com</span></div>
+        <div class="screen">
+          <h3 id="pvName">Your Business</h3>
+          <p id="pvType">Fill in the form and watch this change.</p>
+          <b>Visit us</b>
+          <div class="tiles"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <h2>What we build</h2>
+        <div class="grid">
+          <article><h3>Shop websites</h3><p>Show your products, opening hours and location.</p></article>
+          <article><h3>Business websites</h3><p>Explain your services and help customers contact you.</p></article>
+          <article><h3>Online stores</h3><p>List products and take orders. Scope is agreed before we start.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="process">
+      <h2>How it works</h2>
+      <ol class="grid">
+        <li><h3>Tell us</h3><p>Send the form below with your ideas.</p></li>
+        <li><h3>Review</h3><p>We reply with a plan, price and timeline.</p></li>
+        <li><h3>Launch</h3><p>You approve the design and your site goes live.</p></li>
+      </ol>
+    </section>
+
+    <section class="band" id="brief">
+      <div class="wrap">
+        <h2>Tell us about your website</h2>
+        <form id="form">
+          <label>Your name<input name="Name" required></label>
+          <label>Business name<input name="Business" id="biz" required></label>
+          <label>Email<input type="email" name="Email" required></label>
+          <label>Phone or WhatsApp<input type="tel" name="Phone"></label>
+          <label>Business type
+            <select name="Type" id="type" required>
+              <option value="">Choose one</option>
+              <option>Retail shop</option><option>Restaurant or café</option>
+              <option>Salon or wellness</option><option>Service business</option><option>Other</option>
+            </select>
+          </label>
+          <label>Budget<input name="Budget" placeholder="Amount and currency"></label>
+          <fieldset class="full">
+            <legend>Pages you need</legend>
+            <label><input type="checkbox" name="Pages" value="Home" checked> Home</label>
+            <label><input type="checkbox" name="Pages" value="About"> About</label>
+            <label><input type="checkbox" name="Pages" value="Products"> Products</label>
+            <label><input type="checkbox" name="Pages" value="Gallery"> Gallery</label>
+            <label><input type="checkbox" name="Pages" value="Contact"> Contact</label>
+          </fieldset>
+          <label>Main colour<input type="color" name="Colour" id="colour" value="#7c4dff"></label>
+          <label>Needed by<input type="date" name="Deadline"></label>
+          <label class="full">What should your website do?<textarea name="Details" rows="4" required></textarea></label>
+          <button class="btn full" type="submit">Send request</button>
+          <p class="full" id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year"></span> Mallick Global Media. Founded by Mayukh Mallick.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
